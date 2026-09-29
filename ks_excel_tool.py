@@ -62,7 +62,7 @@ def normalize_for_cp932(text: str) -> str:
         text = text.replace(k, v)
     return text
 
-def wrap_text_kag(text: str, max_len: int = 54) -> list:
+def wrap_text_kag(text: str, max_len: int = 50) -> list:
     """
     Разбивает текст на строки длиной не более max_len.
     Соблюдает границы слов и предотвращает висячую пунктуацию.
@@ -421,7 +421,7 @@ def cmd_insert(input_path: str, scenario_dir: str, output_dir: str = None):
                     continue
                 
                 target_text = normalize_for_cp932(target_text)
-                wrapped_lines = wrap_text_kag(target_text, max_len=54)
+                wrapped_lines = wrap_text_kag(target_text, max_len=50)
                 
                 # Заменяем строки блока новыми строками
                 lines[b['start_idx']:b['end_idx']] = wrapped_lines
