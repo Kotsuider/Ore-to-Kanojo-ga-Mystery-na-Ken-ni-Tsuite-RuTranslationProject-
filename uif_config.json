@@ -1,0 +1,16 @@
+{
+  "injector": {
+    "enable": true,
+    "target_module": "Kanoken.exe",
+    "print_loaded_modules": true,
+    "inject_directly": false
+  },
+  "locale_emulator": {
+    "enable": true,
+    "codepage": 932,
+    "locale": 1041,
+    "charset": 128,
+    "timezone": "Tokyo Standard Time",
+    "wait_for_exit": false
+  }
+}
