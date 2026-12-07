@@ -1,0 +1,12 @@
+{
+  "manifest_version": 1,
+  "generated_at": "2026-12-07T23:22:58.5530825Z",
+  "version": "1.0.1",
+  "files": [
+    {
+      "path": "Patch2.xp3",
+      "sha256": "aecf96d501834733b46e87bbe3686859edc7135410e9471cf997de85ae4db3dd",
+      "size": 11424529
+    }
+  ]
+}

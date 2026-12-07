@@ -30,3 +30,7 @@ Data.xp3
 1.txt
 /.codex-backups
 uif_log.log
+/ASB
+TrnTools/ManifestBuilder.exe
+TrnTools/UpdateManifest.ps1
+Обновить_Манифест.bat

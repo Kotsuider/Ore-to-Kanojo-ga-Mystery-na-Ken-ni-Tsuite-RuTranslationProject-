@@ -1,0 +1,32 @@
+{
+  "version": "1.0.1",
+  "game_title": "Ore to Kanojo ga Mystery na Ken ni Tsuite",
+  "check_process": "Kanoken.eXe",
+  "manifest_url": "https://raw.githubusercontent.com/Kotsuider/Ore-to-Kanojo-ga-Mystery-na-Ken-ni-Tsuite-RuTranslationProject-/main/TrnTools/manifest.json",
+  "files_base_url": "https://raw.githubusercontent.com/Kotsuider/Ore-to-Kanojo-ga-Mystery-na-Ken-ni-Tsuite-RuTranslationProject-/main",
+  "updater": [
+    {
+      "state": "true"
+    }
+  ],
+  "fixes": [
+    {
+      "id": "install_font_cyrillic",
+      "file": "ZenMaruGothicRU-Medium.ttf",
+      "name": "ZenMaruGothicRU-Medium",
+      "state": "true"
+    }
+  ],
+  "glagolic": [
+    {
+      "id": "change_font",
+      "file": "",
+      "name": "Глаголица",
+      "state": "false"
+    }
+  ],
+  "backup": {
+    "enabled": true,
+    "backup_dir": "Backups"
+  }
+}
